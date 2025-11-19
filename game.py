@@ -233,7 +233,7 @@ def draw_menu():
 
     screen.fill("skyblue")
 
-    title_text = "Alien Explorator"
+    title_text = "Alien Exploration"
     title_color = "white"
 
     screen.draw.text(
